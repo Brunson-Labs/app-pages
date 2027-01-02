@@ -14,7 +14,7 @@
   h3 { font-size: 17px; font-weight: 600; margin: 24px 0 4px; }
   p, ul { margin: 0 0 14px; } ul { padding-left: 20px; } li { margin-bottom: 6px; }
   .muted { color: #5e5e63; }
-  a { color: #1f5c4b; }
+  a { color: #1f5c4b; overflow-wrap: anywhere; }
   .fill { background: #ffc414; padding: 1px 6px; border-radius: 5px; }
   nav { margin-bottom: 40px; font-size: 15px; } nav a { margin-right: 18px; }
 </style>
@@ -23,16 +23,20 @@
 <main>
 <nav><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">For the Macro Streak and Workout Streak iPhone apps. Effective December 29, 2026.</p>
+<p class="muted">For the Macro Streak and Workout Streak iPhone apps. Effective January 1, 2027.</p>
 
-<p>Both apps keep what you log on your iPhone. They have no ads and no tracking, and nothing you log is sold or used for advertising. The one record of app use is the update check described below. There is nothing to sign up for.</p>
+<p>Both apps save what you log on your iPhone. A new installation has no sign-up or sign-in. If you are still signed in from an earlier test version, see <a href="#sync">Account sync</a> below. Neither app has ads, tracks you for advertising or sells your data.</p>
 
-<h2>What stays on your iPhone</h2>
+<h2>What the apps save on your iPhone</h2>
 <ul>
 <li><b>Macro Streak:</b> your food log, foods, recipes and saved meals, weigh-ins, body measurements, targets and settings.</li>
-<li><b>Workout Streak:</b> your workouts, cardio, programs, exercises, gyms, body metrics, settings and progress photos. Progress photos never leave your iPhone through the app.</li>
+<li><b>Workout Streak:</b> your workouts, cardio, programs, exercises, gyms, body metrics, optional profile name, settings and progress photos. Progress photos never leave your iPhone through the app.</li>
 <li><b>Between the two apps:</b> if you have both, Macro Streak shares your weigh-ins with Workout Streak, and each shares a few weekly totals for the Weekly Recap (for example days on target, or workouts and volume). This happens in storage on your iPhone that only these two apps can open.</li>
 </ul>
+
+<h2 id="sync">Account sync on earlier installations</h2>
+<p>If you are still signed in from an earlier test version, that app continues to sync when you make changes or reopen it. Supabase stores your login email and links your account to the logs, measurements, plans and settings listed above. This keeps your signed-in devices up to date. In Workout Streak, this includes your profile name if you entered one. Progress photos stay on your phone.</p>
+<p>To stop syncing, open More → Account → Sign Out in each signed-in app. You keep the data on your phone. Signing out leaves the server copy in place, and you cannot sign back in with this version. To remove the server copy, use <a href="#delete">Delete Synced Data</a> before signing out.</p>
 
 <h2>Backups</h2>
 <p>The apps do not save backups by themselves. When you tap “Save a copy”, the app makes one file and you choose where to keep it. We do not receive it. Progress photos are not included.</p>
@@ -54,16 +58,17 @@
 </ul>
 <p>The apps do not read or write Apple Health data and do not use your location.</p>
 
-<h2>Deleting your data</h2>
+<h2 id="delete">Deleting your data</h2>
 <ul>
-<li><b>On your iPhone:</b> More → Delete Data → Delete Local Data. Deleting the app also removes it.</li>
+<li><b>Synced records.</b> First sign out everywhere except one app on one phone so other devices cannot upload their copies again. In the last signed-in app, open More → Account &amp; Data Deletion → Delete Synced Data. This removes both apps’ synced logs, measurements, plans and settings and signs you out. Your login and local copies remain. If you have already signed out, <a href="#contact">contact us</a> for help.</li>
+<li><b>On your iPhone.</b> In More, choose Delete Data (Account &amp; Data Deletion if signed in), then Delete Local Data. This clears that app on this phone. It does not erase synced records.</li>
 <li><b>Backup files:</b> the ones you saved stay where you put them until you delete them. An older iCloud backup stays until you delete it in iPhone Settings, as described above.</li>
 </ul>
 
 <h2>Children</h2>
 <p>The apps are not directed at children under 13, and we do not knowingly collect their data.</p>
 
-<h2>Changes and contact</h2>
+<h2 id="contact">Changes and contact</h2>
 <p>If this policy changes, the new version and its date will be posted here. Questions: <a href="mailto:brunsonlabs.apps+macro@gmail.com">brunsonlabs.apps+macro@gmail.com</a> for Macro Streak or <a href="mailto:brunsonlabs.apps+workout@gmail.com">brunsonlabs.apps+workout@gmail.com</a> for Workout Streak. The apps are published by Brunson Labs.</p>
 </main>
 </body>

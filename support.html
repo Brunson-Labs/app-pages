@@ -16,7 +16,7 @@
   h3 { font-size: 17px; font-weight: 600; margin: 24px 0 4px; }
   p, ul { margin: 0 0 14px; } ul { padding-left: 20px; } li { margin-bottom: 6px; }
   .muted { color: #5e5e63; }
-  a { color: #1f5c4b; }
+  a { color: #1f5c4b; overflow-wrap: anywhere; }
   a:focus-visible { outline: 3px solid #ffc414; outline-offset: 3px; border-radius: 4px; }
   .fill { background: #ffc414; padding: 1px 6px; border-radius: 5px; }
   nav { margin-bottom: 28px; font-size: 15px; } nav a { display: inline-block; padding: 10px 0; margin-right: 18px; }
@@ -47,8 +47,11 @@
 <h3>Can I bring my history from another app?</h3>
 <p>Yes, from a file. In either app, open More → Data Import. Macro Streak reads a food log CSV and a summary XLSX with weigh-ins, custom foods and recipes. Workout Streak reads a workout CSV and a summary XLSX with programs, templates and gyms.</p>
 <h3>Do the apps work without a connection?</h3>
-<p>Yes. Logging, targets, programs and timers all work offline. Macro Streak needs a connection only to download its larger food list, which it asks about first, and to look up a barcode it does not have.</p>
+<p>Yes. Logging, targets, programs and timers all work offline. Both apps check online for updates. Macro Streak also uses a connection for the optional food list and online barcode lookups.</p>
+<h3>Why do I see an Account screen?</h3>
+<p>Only an app still signed in from an earlier test version syncs your records through Supabase. To stop syncing, open More → Account → Sign Out. You keep your local records and cannot sign back in with this version.</p>
 <h3>How do I delete everything?</h3>
+<p>If you are signed in, sign out of all but one app on one device first. In the last signed-in app, choose More → Account &amp; Data Deletion → Delete Synced Data. This removes both apps’ synced records and signs you out. Your login and the copies on your devices remain. If you already signed out, email us for help.</p>
 <p>More → Delete Data → Delete Local Data clears that app on this iPhone. Do it in each app you use. Backup files you saved stay where you put them. An older iCloud backup stays until you delete it in iPhone Settings → your name → iCloud → Storage.</p>
 <h3>Where is the Weekly Recap?</h3>
 <p>On Sunday and Monday, Macro Streak shows it on the Strategy tab and Workout Streak on the Dashboard. On other days, open it from the insights list. If you have both apps, each recap also shows a few totals from the other.</p>
